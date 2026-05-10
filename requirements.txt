@@ -1,0 +1,5 @@
+growwapi==1.5.0
+pyotp==2.9.0
+pandas==2.3.3
+rich==15.0.0
+python-dotenv==1.2.2
